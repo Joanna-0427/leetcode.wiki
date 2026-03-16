@@ -34,3 +34,17 @@ Example Usage:
 
 print(is_symmetrical_title("A Santa at NASA"))
 print(is_symmetrical_title("Social Media")) 
+
+
+### Problem 4: Engagement Boost
+You track your daily engagement rates as a list of integers, sorted in non-decreasing order. To analyze the impact of certain strategies, you decide to square each engagement rate and then sort the results in non-decreasing order.
+
+Given an integer array engagements sorted in non-decreasing order, return an array of the squares of each number sorted in non-decreasing order.
+
+Modify the solution below to use the two-pointer technique.
+
+
+Example Usage:
+
+print(engagement_boost([-4, -1, 0, 3, 10]))
+print(engagement_boost([-7, -3, 2, 3, 11]))
