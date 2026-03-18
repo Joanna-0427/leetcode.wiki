@@ -65,3 +65,11 @@ Example Usage:
 
 print(time_required_to_stream([2, 3, 2], 2)) 
 print(time_required_to_stream([5, 1, 1, 1], 0)) 
+
+
+### Problem 8: Find Closest NFT Values
+Buyers often look for NFTs that are closest in value to their budget. Given a sorted list of NFT values and a budget, you need to find the two NFT values that are closest to the given budget: one that is just below or equal to the budget and one that is just above or equal to the budget. If an exact match exists, it should be included as one of the values.
+
+Write the find_closest_nft_values() function, which takes a sorted list of NFT values and a budget, and returns the pair of the two closest NFT values.
+
+Evaluate the time and space complexity of your solution. Define your variables and provide a rationale for why you believe your solution has the stated time and space complexity.
