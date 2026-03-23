@@ -7,7 +7,7 @@ Output: 2
 Input: nums = [1, 2, 3], k = 7  
 Output: 0
 
-###2. Check if Array Is Sorted and Rotated
+### 2. Check if Array Is Sorted and Rotated
 
 Given an array nums, return True if the array was originally sorted in non-decreasing order, then rotated some number of positions (including zero). Otherwise, return False.
 
