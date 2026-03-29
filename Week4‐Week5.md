@@ -28,7 +28,7 @@ Input: nums = [2,1,3,4]
 Output: False  
 Explanation: There is no sorted array once rotated that can make nums.
 
-### Find Closest NFT Values
+###3. Find Closest NFT Values
 Buyers often look for NFTs that are closest in value to their budget. Given a sorted list of NFT values and a budget, you need to find the two NFT values that are closest to the given budget: one that is just below or equal to the budget and one that is just above or equal to the budget. If an exact match exists, it should be included as one of the values.
 
 Write the find_closest_nft_values() function, which takes a sorted list of NFT values and a budget, and returns the pair of the two closest NFT values.
@@ -44,7 +44,7 @@ print(find_closest_nft_values(nft_values_2, 6.5))
 print(find_closest_nft_values(nft_values_3, 3.0))
 
 
-### Copy Linked List
+###4. Copy Linked List
 
 Write a function copy_ll() that takes in the head of a linked list and creates a complete copy of that linked list.
 
@@ -82,7 +82,7 @@ print_linked_list(mario)
 
 
 
-### Find Length of Doubly Linked List from Any Node
+###5. Find Length of Doubly Linked List from Any Node
 
 Write a function get_length() that takes in a node at an unknown position within a doubly linked list. The function should return the length of the entire list.
 
