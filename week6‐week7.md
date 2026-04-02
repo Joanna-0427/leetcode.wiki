@@ -31,7 +31,7 @@ class Node:
         self.value = value
         self.next = next
 
-# For testing
+For testing
 def print_linked_list(head):
     current = head
     while current:
