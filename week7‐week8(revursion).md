@@ -24,3 +24,7 @@ mission1 = Node(1, Node(2, Node(4)))
 mission2 = Node(1, Node(3, Node(4)))
 
 print_linked_list(merge_missions(mission1, mission2))
+
+
+### # Calculating Village Size
+In the kingdom of Codepathia, the queen determines how many resources to distribute to a village based on its class. A village's class is equal to the number of digits in its population. Given an integer population, write a function get_village_class() that returns the number of digits in population.
